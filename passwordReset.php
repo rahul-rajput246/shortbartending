@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Admin form</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+	<style>
+		*{
+			padding:0;
+			margin:0;
+			box-sizing:border-box;
+		}
+		section {
+			height: 100vh;
+			background-image: url(assets/images/hero-banner.jpg);
+			background-size: cover;
+			background-position: center;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			box-shadow: inset 0px 0px 0px 2000px #00000005;
+		}
+		.form {
+			height: auto;
+			width: 600px;
+			background-color: #00000096;
+			border-top: solid #b56c00;
+			border-radius: 30px;
+			padding: 40px;
+			margin: 0 auto;
+		}
+		.icon-row {
+			display: flex;
+			justify-content: center;
+		}
+		.icon-img {
+			width: 100px;
+		}
+		label.login-form-heading {
+			display: block;
+			padding: 10px 0px;
+			font-size: 18px;
+			color: #ffffff;
+			font-weight: 500;
+			letter-spacing: 1px;
+		}
+		.input-email {
+			width: 100%;
+			border-radius: 10px;
+			background: #00000000;
+			border: 1px solid #ffffff;
+			padding: 10px;
+			margin-bottom: 25px;
+			outline: none;
+			color: #fff;
+		}
+		.form-btn {
+			width: 100%;
+			background: #e18e16;
+			border-radius: 8px;
+			font-family: "ubuntu-bold", sans-serif;
+			font-size: 15px;
+			font-weight: 800;
+			padding: 10px;
+			color: #fff;
+			outline: none;
+			border: 0px;
+		}
+		.forget-text {
+			text-align: center;
+			width: 100%;
+			display: block;
+			margin-top: 18px;
+			color: #dba342;
+			line-height: 1;
+			font-family: "ubuntu-bold", sans-serif;
+			font-weight: 600;
+			font-size: 14px;
+		}
+		.input-email:focus {
+			border: 1px solid #e18e16;
+		}
+	</style>
+</head>
+<body>
+	<main>
+		<section>
+			<div class="container">
+				<div class="row">
+					<div class="col-12 col-sm-12 col-md-12 col-lg-12">
+					
+							<div class="form">
+								<div class="icon-row">
+									<img class="icon-img" src="assets/images/logo.webp" />
+								</div>
+								
+								<form method="post" action="#">
+								
+									<div class="form-items">
+										<label class="login-form-heading" for="email">Email Address</label>
+										<input class="input-email" type="email" name="email" id="email" required>
+									</div>
+									
+									<button id="form-btn" class="form-btn" type="button">SIGN IN</button>
+									
+								</form>
+								
+							</div>  
+						
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
